@@ -1,6 +1,10 @@
+
+
 # Pull To Refresh for Jetpack Compose
 
 A library which provides a layout which provides the pull-to-refresh UX pattern.
+
+Note that the content you pass in must be scrollable so that it can receive vertical swipe events.
 
 <img src="arts/basic.gif">
 
